@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>More about me | Nana</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+
+        <nav class="navbar">
+  <a href="#" class="logo-box">NY.</a>
+</nav>
+
+        <nav class="navbar" id="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+        </nav>
+
+        <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navbar">
+            ☰
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- Introduction -->
+        <section class="about-section">
+
+            <p class="subtitle">GET TO KNOW ME</p>
+
+            <h1>About <span>Me</span></h1>
+
+            <p class="about-description">
+                Hello! My name is Nana.
+
+                I'm a First Year Computer Engineering student of the Kwame Nkrumah University of Science and Technology coming from the suburbs of accra.
+                One of my many interests is in technology, programming and web development which I developed around the age of 16 and is firing my urge to know more.
+
+                I enjoy learning new things, solving
+                problems and discovering how technology works.
+
+                My goal is to develop my skills, unlock my full potential and more whiles creating
+                useful digital solutions.
+            </p>
+
+        </section>
+
+        <!-- Interests -->
+        <section class="section interests">
+
+            <h2>My Interests</h2>
+
+            <p>Things I enjoy learning and exploring.</p>
+
+            <div class="projects-container">
+
+                <article class="project-card">
+                    <h3>Technology</h3>
+                    <p>
+                        Exploring computers and their systems, electronics
+                        and emerging technologies.
+                    </p>
+                </article>
+
+                <article class="project-card">
+                    <h3>Programming</h3>
+                    <p>
+                        Learning programming languages
+                        and developing problem-solving skills.
+                    </p>
+                </article>
+
+                <article class="project-card">
+                    <h3>Innovation</h3>
+                    <p>
+                        Finding creative as well as fun ways to solve
+                        everyday problems.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Contact -->
+        <section class="contact-section" id="contact">
+
+            <h2>Get In Touch</h2>
+
+            <p>
+                Have a question or want to work together?
+                Send me a message.
+            </p>
+
+            <form id="contact-form">
+
+                <div class="form-group">
+
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="message">Your Message</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message here"
+                        required
+                    ></textarea>
+
+                </div>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+                <p id="form-status" role="status"
+                   aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 motionnn. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

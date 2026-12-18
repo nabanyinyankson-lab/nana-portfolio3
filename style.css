@@ -1,0 +1,369 @@
+
+/* =================================
+   1. GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #294392;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* =================================
+   2. HEADER AND NAVIGATION
+================================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 8%;
+    background-color: #111827;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #3b82f6;
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #3b82f6;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* =================================
+   3. HERO SECTION
+================================= */
+
+.hero {
+    min-height: 75vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 80px 8%;
+
+    background: linear-gradient(
+        135deg,
+        #0b1120,
+        #172554
+    );
+}
+
+.hero-content {
+    max-width: 750px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #60a5fa;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: #3b82f6;
+}
+
+.hero h2 {
+    font-size: 23px;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #94a3b8;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+/* =================================
+   4. BUTTONS
+================================= */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+
+    background-color: #2563eb;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 6px;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+.btn.secondary {
+    background-color: transparent;
+    border: 1px solid #3b82f6;
+}
+
+.btn.secondary:hover {
+    background-color: #1e3a8a;
+}
+
+/* =================================
+   5. GENERAL SECTIONS
+================================= */
+
+.section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.section > p {
+    color: #94a3b8;
+    margin-bottom: 35px;
+}
+
+/* =================================
+   6. SKILLS SECTION - FLEXBOX
+================================= */
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background-color: #1e293b;
+    color: #60a5fa;
+
+    padding: 15px 30px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background-color: #1e3a8a;
+    transform: translateY(-5px);
+}
+
+/* =================================
+   7. PROJECTS SECTION - CSS GRID
+================================= */
+
+.projects {
+    background-color: #111827;
+}
+
+/* for the css grid */
+.projects-container {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr); 
+    /* the repeat is to know how many times it should appear */
+
+    gap: 25px;
+}
+
+.project-card {
+    background-color: #1e293b;
+
+    padding: 30px;
+    border-radius: 10px;
+
+    border: 1px solid #334155;
+
+    text-align: left;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: #3b82f6;
+}
+
+.project-card h3 {
+    color: #60a5fa;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #cbd5e1;
+}
+
+/* =================================
+   8. FOOTER
+================================= */
+
+.footer {
+    text-align: center;
+    padding: 25px;
+
+    background-color: #080d18;
+    color: #94a3b8;
+}
+
+/* =================================
+   9. MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 18px 5%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+        background-color: #111827;
+
+        flex-direction: column;
+        align-items: center;
+
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .navbar.show {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 65vh;
+        padding: 60px 5%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .section {
+        padding: 50px 5%;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =================================
+   10. SMALLER PHONE SCREENS
+================================= */
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 17px;
+    }
+
+    .btn {
+        padding: 10px 18px;
+    }
+
+}
+
+.logo-box {
+  color: #ffffff;               /* Crisp white text */
+  text-decoration: none;        /* Removes the default link underline */
+  font-weight: 700;             /* Makes the text bold */
+  font-size: 1.1rem;            /* Adjust size as needed */
+  letter-spacing: 1.5px;        /* Adds clean spacing between letters */
+  
+  /* The Rounded Box Styling */
+  border: 2px solid #38bdf8;    /* Bright sky-blue border that pops */
+  border-radius: 8px;           /* Controls how round the corners are */
+  padding: 6px 14px;            /* Space inside the box (top/bottom, left/right) */
+  display: inline-block;        /* Ensures padding and border wrap properly */
+  transition: all 0.3s ease;    /* Smooth animation when hovered */
+}
+
+/* Optional: Subtle hover effect */
+.logo-box:hover {
+  background-color: #38bdf8;
+  color: #0f172a;               /* Dark text when box fills with blue */
+}
